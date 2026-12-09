@@ -1,0 +1,6 @@
+{
+  "name": "CARRITO 10",
+  "description": "Comida callejera gourmet nocturna en Santiago, Chile. Burgers Smash, Completos de Autor y Papas Bravas de 19:00 a 02:00.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
